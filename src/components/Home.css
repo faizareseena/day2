@@ -1,0 +1,42 @@
+.home {
+  height: calc(100vh - 60px); /* full screen minus navbar */
+  background-color: #0a1a2f;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  text-align: center;
+}
+
+.home-title {
+  font-size: 64px;
+  font-weight: bold;
+  color: #4da3ff; /* same accent as navbar */
+  margin-bottom: 10px;
+}
+
+.home-subtitle {
+  font-size: 18px;
+  max-width: 500px;
+  margin-bottom: 30px;
+  color: #cfd9e6;
+}
+
+.home-btn {
+  background-color: #4da3ff;
+  color: #0a1a2f;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #78b7ff;
+}
